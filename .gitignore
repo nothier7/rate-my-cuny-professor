@@ -1,0 +1,19 @@
+# Environment and local-only files
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Dependency and build output
+node_modules/
+dist/
+zip/
